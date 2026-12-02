@@ -1,3 +1,4 @@
+sequenceDiagram
 %% TODO: Create a sequence diagram showing the interaction timeline between components
 %%
 %% Your diagram should include participants for:
@@ -15,5 +16,13 @@
 %%      see demo/diagrams/sequence.mmd for sequenceDiagram syntax examples
 %% Render with: mmdc -i diagrams/sequence.mmd -o diagrams/sequence.svg
 
-sequenceDiagram
     %% Define your actors/participants and show the interaction flow
+    actor Customer
+    participant System as Ticket System
+    participant Triage as Triage Agent
+    participant CRM
+    participant Tech as Technical Agent
+    participant Bill as Billing Agent
+    participant KB as Knowledge Base Agent
+    participant Route as Routing Agent
+    participant Dest as Destination

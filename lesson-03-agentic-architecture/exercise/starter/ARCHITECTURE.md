@@ -85,10 +85,12 @@ INSTRUCTIONS:
 
 | Agent | Responsibility | Tools | Model | Parallel? |
 |-------|---------------|-------|-------|-----------|
-| TODO | TODO | TODO | TODO | TODO |
-| TODO | TODO | TODO | TODO | TODO |
-| TODO | TODO | TODO | TODO | TODO |
-| TODO | TODO | TODO | TODO | TODO |
+| Triage | Determines urgency and type, customer tier | CRMlookup | Haiku | No |
+| Technical | Analyzes technical issues and handles  bugs, API issues, Integrations | Error logs, Docs, Github | Sonnet    | Yes |
+| Billing | Analyzes billing issue, payments, refunds, upgrades |  Billing API, Invoice sys, Refund API  |  Haiku | Yes |
+| Researcher | Searches KB for existing solutions and provides how-tos, FAQs,  | KB SearchTool, past tickets, | Haiku | Yes |
+| Router | Decides to provide solution or route to human| None | Haiku | No |
+| Escalation| If solution not provided by SLA time, esclate | None | Sonnet | Yes |
 
 <!--
 HINTS:
@@ -103,11 +105,16 @@ HINTS:
 ### Pros
 
 <!-- TODO: List advantages of multi-agent approach -->
+- Parallelization
+- Specialization at agent level
+- Match model ability/cost with task complexity
 
 ### Cons
 
 <!-- TODO: List disadvantages of multi-agent approach -->
-
+- Higher development complexity
+- Multiple API calls
+- Additional classification and routing steps as possible sources of mistakes 
 ### Estimated Performance
 
 <!-- TODO: Provide performance estimates -->
